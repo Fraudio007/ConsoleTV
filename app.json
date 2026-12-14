@@ -1,9 +1,9 @@
 {
   "build": 2,
-  "version": "1.0.1",
-  "url": "https://github.com/Fraudio007/ConsoleTV/releases/download/v1.0.1/XuperTV360.xex",
+  "version": "1.2.3",
+  "url": "https://github.com/Fraudio007/ConsoleTV/releases/download/1.2.3/default.xex",
   "hash": "88f03497ad1e5a6ea915c093f27ef37cbd4e8b0df23797a68f151db7b35c3695",
   "size": 12369920,
-  "notesEn": "Mejoras y correcciones",
-  "notesPt": "Mejoras y correcciones"
+  "notesEn": "Actualizacion v1.2.3",
+  "notesPt": "Actualizacion v1.2.3"
 }
