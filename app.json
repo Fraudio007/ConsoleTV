@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "kind": "tube360-app",
-  "build": 8,
-  "version": "1.3.4",
-  "url": "https://github.com/Fraudio007/ConsoleTV/releases/download/1.3.4/default.xex",
-  "size": 12419072,
-  "sha256": "7b48fb25fbda20e337cedf98968f16a82f19006e21d3ed6e031edc3064898a8f",
+  "build": 9,
+  "version": "1.3.5",
+  "url": "https://github.com/Fraudio007/ConsoleTV/releases/download/1.3.5/default.xex",
+  "size": 12451840,
+  "sha256": "ca9273c4bc87c5a30559316edb2ca93317fd6898d5b6d99f0be98af045ecc66e",
   "notes": {
     "en": "Esta actualizacion incluye mejoras importantes y correcciones de errores",
     "pt": "Esta actualizacion incluye mejoras importantes y correcciones de errores"
